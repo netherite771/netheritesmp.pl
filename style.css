@@ -1,0 +1,396 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #0c0b0b;
+    color: white;
+}
+
+/* NAVBAR */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #151111;
+    border-bottom: 1px solid #302020;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #ff492e;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c5baba;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff492e;
+}
+
+header > a {
+    text-decoration: none;
+    background: #e83b24;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+header > a:hover {
+    background: #ff6245;
+    transform: translateY(-3px);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+        linear-gradient(90deg, #0c0b0b 15%, #0c0b0bc9 70%, #0c0b0b99),
+        url("https://images.unsplash.com/photo-1607513746994-51f730a44832?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.subtitle {
+    color: #ff5738;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: clamp(45px, 7vw, 85px);
+    font-weight: 900;
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: #ff492e;
+}
+
+.description {
+    color: #bdb1b1;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.main-button,
+.second-button {
+    padding: 16px 27px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.main-button {
+    background: #ed4329;
+    color: white;
+}
+
+.main-button:hover {
+    background: #ff6549;
+    transform: translateY(-4px);
+}
+
+.second-button {
+    border: 1px solid #ed4329;
+    color: white;
+}
+
+.second-button:hover {
+    background: #ed4329;
+}
+
+/* SERVER IP */
+
+.serwer-ip {
+    margin-top: 40px;
+    padding: 20px;
+    background: #171313;
+    border-left: 4px solid #ed4329;
+    max-width: 340px;
+    border-radius: 5px;
+}
+
+.serwer-ip span {
+    color: #ff6245;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.serwer-ip h3 {
+    margin: 8px 0;
+    font-size: 18px;
+}
+
+.serwer-ip p {
+    color: #999;
+    font-size: 12px;
+}
+
+/* MODES */
+
+.modes {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.modes h2,
+.about h2 {
+    font-size: 40px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+}
+
+.modes h2 span,
+.about h2 span {
+    color: #ff492e;
+    margin-left: 10px;
+}
+
+.mode-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 320px));
+    justify-content: center;
+    gap: 25px;
+}
+
+.mode-card {
+    background: #171313;
+    padding: 40px 25px;
+    border: 1px solid #302020;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.mode-card:hover {
+    transform: translateY(-10px);
+    border-color: #ed4329;
+    box-shadow: 0 10px 35px #ed432922;
+}
+
+.mode-icon {
+    font-size: 45px;
+    color: #ff492e;
+    margin-bottom: 20px;
+}
+
+.mode-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.mode-card p {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about {
+    padding: 90px 10%;
+    background: #151111;
+    text-align: center;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.about-box {
+    background: #211818;
+    border: 1px solid #352323;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.about-box h3 {
+    color: #ff492e;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.about-box h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.about-box p {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* ADMINISTRATION */
+
+.suport {
+    margin-top: 30px;
+}
+
+.suport h5 {
+    font-size: 20px;
+    color: #ff492e;
+    margin-bottom: 15px;
+}
+
+/* DISCORD */
+
+.discord {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.discord h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #080707;
+    padding: 35px 15px;
+    text-align: center;
+    border-top: 1px solid #302020;
+}
+
+footer p {
+    color: #777;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    header {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 70px 7%;
+    }
+}
+
+@media (max-width: 500px) {
+    .logo {
+        font-size: 21px;
+    }
+
+    header > a {
+        padding: 10px 15px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .modes h2,
+    .about h2 {
+        font-size: 30px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .buttons a {
+        text-align: center;
+    }
+}
+.discord-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 16px 35px;
+
+    background: #5865F2;
+    color: white;
+
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 14px;
+
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.discord-button:hover {
+    background: #4752c4;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px #5865f255;
+}
